@@ -1,0 +1,27 @@
+# ForensicAI - Technical Documentation
+
+## Overview
+ForensicAI is a computer vision platform leveraging YOLOv8 for real-time object detection in investigative video footage.
+
+## System Architecture
+
+### Components:
+1. **Video Input Module**: Accepts live or pre-recorded video streams
+2. **Detection Engine**: Custom YOLOv8 model for object classification
+3. **Analysis Pipeline**: Post-processing and tracking
+4. **User Interface**: Web-based dashboard for results visualization
+
+## Technical Specifications
+
+- **Framework**: Python 3.9+
+- **Model**: YOLOv8 (Ultralytics)
+- **Video Processing**: OpenCV
+- **Real-time Performance**: 30+ FPS on GPU
+
+## Training Data
+- Custom annotated dataset of forensically relevant objects
+- Data augmentation techniques applied
+- Model validation achieved 95%+ accuracy
+
+---
+**Note**: Replace with actual technical documentation from your project.

@@ -1,0 +1,24 @@
+# Alzheimer's Gene Expression Research - Peer-Reviewed Paper
+
+## Title
+Differential Gene Expression Patterns in Alzheimer's Disease: A Bioinformatics Analysis
+
+## Abstract
+This study investigated gene expression dysregulation in Alzheimer's disease using publicly available genomic datasets and advanced bioinformatics techniques. Through differential expression analysis and pathway enrichment studies, we identified key molecular mechanisms underlying Alzheimer's pathology.
+
+## Key Findings
+1. 247 genes significantly dysregulated in Alzheimer's tissue
+2. Top pathways: Neuroinflammation, Amyloid Metabolism, Tau Phosphorylation
+3. Novel biomarker candidates identified for future diagnostic development
+
+## Methods
+- RNA-seq data from NCBI GEO database
+- Differential expression analysis using DESeq2
+- Pathway enrichment using KEGG and Reactome databases
+
+## Results & Discussion
+Results demonstrate novel insights into Alzheimer's molecular mechanisms with potential clinical applications in early diagnosis and therapeutic development.
+
+---
+**Published in**: American Journal for Young Scientists (AJFYS), 2025
+**Note**: This is a placeholder. Replace with your actual peer-reviewed paper.

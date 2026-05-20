@@ -1,0 +1,44 @@
+# Research Methodology - Alzheimer's Gene Expression Study
+
+## Study Design
+Observational, computational analysis of public genomic datasets.
+
+## Data Sources
+1. **GEO Database**: Gene Expression Omnibus (NCBI)
+2. **Datasets**: Multiple Alzheimer's disease RNA-seq studies
+3. **Controls**: Age-matched, cognitively normal subjects
+
+## Analytical Methods
+
+### 1. Data Processing
+- Quality control and normalization
+- Batch effect correction
+- Filtering of low-expression genes
+
+### 2. Differential Expression Analysis
+- Statistical method: DESeq2 (Negative Binomial)
+- Significance threshold: padj < 0.05, log2FC > 1
+- Multiple testing correction applied
+
+### 3. Pathway Enrichment
+- Database: KEGG and Reactome
+- Statistical test: Hypergeometric test
+- FDR correction: < 0.05
+
+### 4. Validation
+- Cross-dataset validation
+- Literature mining for known associations
+- Functional annotation
+
+## Tools Used
+- R programming language
+- Bioconductor packages (DESeq2, clusterProfiler)
+- Python for visualization
+
+## Ethical Considerations
+- All data publicly available (de-identified)
+- No new human subjects involved
+- Appropriate data usage authorization
+
+---
+**Note**: Replace with your actual methodology document.
